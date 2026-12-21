@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LarryX — Travel router setup and support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#102f34;font:17px/1.52 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:24px clamp(18px,4vw,54px)}
+nav,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}nav b{font-size:25px;letter-spacing:-1px}a{color:inherit}nav a{font-weight:650;font-size:15px}
+header{display:grid;grid-template-columns:3fr 2fr;align-items:center;background:#103e3d;color:#f9fff5;padding:clamp(24px,5vw,58px);border-radius:26px;margin-top:26px}
+h1{font-size:clamp(38px,5vw,67px);line-height:1.03;letter-spacing:-.05em;margin:20px 0}header p{color:#d4e9df;max-width:440px}svg{width:100%}small{font-weight:700;letter-spacing:.1em;color:#c6f591}
+section{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}
+article{background:white;border:1px solid #d6e1d9;border-radius:22px;padding:clamp(18px,3vw,32px);display:flex;flex-direction:column}
+article h2{margin:0;font-size:22px;letter-spacing:-.03em}article p{flex:1}strong{font-size:40px;letter-spacing:-.04em;margin-right:8px}
+.cta{display:block;text-align:center;font-weight:700;text-decoration:none;background:#14524c;color:white;padding:14px;border-radius:12px}
+article:first-child .cta{background:#c6f591;color:#153a32}.cta:hover{box-shadow:0 0 0 3px #539c79}footer,aside{font-size:15px;padding:12px 0}footer{border-top:1px solid #ccd9d1}
+dialog{max-width:min(420px,90vw);border:none;border-radius:18px;color:inherit;padding:28px}dialog::backdrop{background:#0d302fa8}button{font:inherit;cursor:pointer;border:0}
+@media(max-width:680px){header,section{grid-template-columns:1fr}svg{display:none}nav b{font-size:22px}}
+</style></head><body><main>
+<nav><b>◒ LarryX</b><a href="#appointments">Setup &amp; support ↓</a></nav>
+<header><div><small>TRAVEL ROUTER SETUP</small><h1>Bring your router.<br>We’ll help with<br>the setup.</h1>
+<p>Buy your own travel router on Amazon. Meet with a technician to set up Wi-Fi, check your connection and practice switching to a phone hotspot.</p></div>
+<svg viewBox="0 0 340 300" role="img" aria-label="Travel router with a wireless signal">
+<g fill="none" stroke="#528581"><circle cx="170" cy="150" r="140"/><circle cx="170" cy="150" r="115"/><circle cx="170" cy="150" r="90"/></g>
+<g stroke="#c6f591" stroke-width="10" fill="none" stroke-linecap="round"><path d="M110 84Q170 30 230 84M134 105Q170 73 206 105M159 126Q170 116 181 126"/></g>
+<rect x="55" y="175" width="230" height="73" rx="22" fill="#082729"/><rect x="55" y="153" width="230" height="72" rx="21" fill="#eef7e8"/>
+<g fill="#163f40"><rect x="80" y="183" width="65" height="9" rx="4"/><circle cx="228" cy="188" r="6"/><circle cx="250" cy="188" r="6"/></g></svg></header>
+<section id="appointments">
+<article><h2>Initial setup</h2><div><strong>$165</strong>one time · 60 minutes</div><p>We’ll review your model and firmware, walk through a backup and test supported settings together. Hardware is sold separately.</p>
+<a class="cta" href="#setup-preview" data-event="Setup · $165">Book setup on Calendly</a></article>
+<article><h2>Follow-up support</h2><div><strong>$35</strong>per hour</div><p>Book another hour when you need help with a new network, a changed setting or a connection problem.</p>
+<a class="cta" href="#support-preview" data-event="Follow-up · $35">Book support on Calendly</a></article></section>
+<aside><b>Booking preview.</b> No appointments or payments are available yet. When booking opens, you’ll pay in advance on Calendly to reserve your hour. Prices are in USD. No subscription.</aside>
+<footer>Check with us before buying. Retail router qualification is still in progress.</footer>
+<dialog aria-live="polite"><h2></h2><p>Calendly booking is coming soon. This preview reserves no time and takes no payment.</p><form method="dialog"><button class="cta">Close preview</button></form></dialog></main>
+<script>
+const modal=document.querySelector('dialog');
+for(const link of document.querySelectorAll('[data-event]'))link.onclick=e=>{
+ e.preventDefault();modal.querySelector('h2').textContent=link.dataset.event;modal.showModal()
+}
+</script></body></html>
